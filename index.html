@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<link rel="stylsheet" href="style.css">
+<html lang="uk">
+<head>
+    <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <title>Coffee House U20</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Coffee House U20</h1>
+    <nav>
+        <a href="#">Головна</a>
+        <a href="#about">Про нас</a>
+        <a href="#menu">Меню</a>
+        <a href="#">Контакти</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Найкраща кава в місті</h2>
+    <p>Свіжа обсмажка зерен кожного дня</p>
+    <button onclick="openPopup()">Замовити</button>
+</section>
+
+<section class="about fade-in">
+    <h2>Про нас</h2>
+    <p>Ми готуємо каву з любов’ю вже 5 років</p>
+</section>
+
+<section class="menu fade-id" id="menu">
+    <h2>Наше меню</h2>
+
+    <div class="menu-items">
+        <div class="card">
+            <img src="images/espresso.jpg">
+            <h3>Еспресо</h3>
+            <p class="price">40 грн</p>
+        </div>
+
+        <div class="card">
+            <img src="images/americano1.jpg">
+            <h3>Американо</h3>
+            <p class="price">45 грн</p>
+        </div>
+
+        <div class="card">
+            <img src="images/cappuccino.jpg">
+            <h3>Капучино</h3>
+            <p class="price">55 грн</p>
+        </div>
+
+        <div class="card">
+            <img src="images/latte.jpg">
+            <h3>Латте</h3>
+            <p class="price">55 грн</p>
+        </div>
+
+        <div class="card">
+            <img src="images/tea1.jpg">
+            <h3>Пу-ер</h3>
+            <p class="price">50 грн</p>
+        </div>
+
+        <div class="card">
+            <img src="images/tea.jpg">
+            <h3>Бабл-Ті</h3>
+            <p class="price">80 грн</p>
+        </div>
+
+        <div class="card">
+            <img src="images/donuts.jpg">
+            <h3>Пончик</h3>
+            <p class="price">60 грн</p>
+        </div>
+
+        <div class="card">
+            <img src="images/croissants.jpg">
+            <h3>Круасан</h3>
+            <p class="price">57 грн</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>2026 Coffee House U20</p>
+</footer>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+    <div class="popup-content">
+        <h2>Сформувати замовлення</h2>
+        <a href="tel:+380967792199">Подзвонити:+380967792199</a>>
+        <button onclick="closePopup()">Закрити</button>
+    </div>
+</div>
+
+<script>
+function openPopup() {
+    document.getElementById("popup").style.display = "flex";
+}
+
+function closePopup() {
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+<script src="script.js"></script>
+</body>
+</html>
